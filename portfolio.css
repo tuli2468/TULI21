@@ -1,0 +1,240 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+ }
+ 
+ body {
+     background: #0e1a2b;
+     color: #ffffff;
+     transition: 0.5s;
+ }
+ 
+ .navbar {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px 25px;
+     background: #0b1523;
+     position: fixed;
+     width: 100%;
+     top: 0;
+     z-index: 100;
+     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+ }
+ 
+ .logo {
+     font-size: 24px;
+     font-weight: bold;
+     color: #00d8ff;
+ }
+ 
+ .nav-links {
+     list-style: none;
+     display: flex;
+     gap: 18px;
+ }
+ 
+ .nav-links li {
+     cursor: pointer;
+     font-weight: 500;
+     padding: 6px 10px;
+     color: #fff;
+     transition: 0.3s;
+ }
+ 
+ .nav-links li:hover {
+     background: rgba(0, 216, 255, 0.25);
+     border-radius: 6px;
+ }
+ 
+ .menu {
+     display: none;
+     font-size: 24px;
+     cursor: pointer;
+     color: #fff;
+ }
+ 
+ .page {
+     display: none;
+     padding: 120px 25px 60px;
+     min-height: 100vh;
+ }
+ 
+ .page.active {
+     display: block;
+ }
+ 
+ .home .hero {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 80px;
+     max-width: 1100px;
+     margin: 0 auto;
+ }
+ 
+ .home img {
+     width: 260px;
+     border-radius: 50%;
+     border: 4px solid #00d8ff;
+     box-shadow: 0 0 25px rgba(0, 216, 255, 0.5);
+     order: 1;
+ }
+ 
+ .home .hero-text {
+     max-width: 620px;
+     text-align: left;
+     order: 2;
+ }
+ 
+ .home .hero-text h1 {
+     font-size: 38px;
+     margin-bottom: 10px;
+ }
+ 
+ .home .hero-text span {
+     color: #00d8ff;
+ }
+ 
+ .home .hero-text p {
+     font-size: 16px;
+     color: #cfcfcf;
+     line-height: 1.7;
+     margin-bottom: 12px;
+ }
+ 
+ .stats {
+     display: flex;
+     justify-content: center;
+     gap: 40px;
+     margin-top: 45px;
+ }
+ 
+ .stats h2 {
+     color: #00d8ff;
+     font-size: 32px;
+ }
+ 
+ .stats p {
+     color: #ccc;
+ }
+ 
+ .desc {
+     max-width: 750px;
+     margin: 10px auto 35px;
+     font-size: 16px;
+     color: #ccc;
+     line-height: 1.6;
+     text-align: center;
+ }
+ 
+ .cards {
+     display: flex;
+     justify-content: center;
+     gap: 25px;
+     flex-wrap: wrap;
+ }
+ 
+ .cards.two-column .card {
+     flex: 0 0 45%;
+ }
+ 
+ .card {
+     background: #5e3c5e;
+     padding: 22px;
+     border-radius: 16px;
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+     transition: 0.35s;
+ }
+ 
+ .card h3 {
+     color: #00d8ff;
+     margin-bottom: 10px;
+ }
+ 
+ .card p {
+     color: #cfcfcf;
+     font-size: 14px;
+     line-height: 1.6;
+ }
+ 
+ .card:hover {
+     transform: translateY(-12px);
+     box-shadow: 0 0 25px #00d8ff, 0 0 35px #36d1dc;
+ }
+ 
+ .skill-box {
+     width: 320px;
+     margin: 30px auto;
+ }
+ 
+ .skill-box p {
+     margin-bottom: 6px;
+ }
+ 
+ .bar {
+     background: #333;
+     height: 12px;
+     border-radius: 10px;
+     margin-bottom: 18px;
+     overflow: hidden;
+ }
+ 
+ .bar span {
+     display: block;
+     height: 100%;
+     background: linear-gradient(to right, #00d8ff, #36d1dc);
+     border-radius: 10px;
+ }
+ 
+ .theme-btn {
+     display: block;
+     margin: 35px auto 0;
+     padding: 12px 28px;
+     border: none;
+     border-radius: 25px;
+     background: linear-gradient(to right, #00d8ff, #36d1dc);
+     color: white;
+     font-size: 15px;
+     cursor: pointer;
+     transition: 0.3s;
+ }
+ 
+ .theme-btn:hover {
+     background: linear-gradient(to right, #36d1dc, #00d8ff);
+ }
+ 
+ @media(max-width:768px) {
+     .nav-links {
+         display: none;
+         flex-direction: column;
+         background: #0b1523;
+         position: absolute;
+         right: 0;
+         top: 60px;
+         width: 220px;
+     }
+     .nav-links.show {
+         display: flex;
+     }
+     .menu {
+         display: block;
+     }
+     .home .hero {
+         flex-direction: column;
+         text-align: center;
+     }
+     .home img {
+         order: 1;
+         margin-bottom: 40px;
+     }
+     .home .hero-text {
+         order: 2;
+         text-align: center;
+     }
+     .cards.two-column .card {
+         flex: 0 0 100%;
+     }
+ }

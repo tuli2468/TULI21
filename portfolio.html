@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tuli Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <h2 class="logo">TuliPortfolio</h2>
+        <ul class="nav-links" id="navLinks">
+            <li onclick="showPage('home')">Home</li>
+            <li onclick="showPage('about')">About</li>
+            <li onclick="showPage('skills')">Skills</li>
+            <li onclick="showPage('projects')">Projects</li>
+            <li onclick="showPage('services')">Services</li>
+            <li onclick="showPage('experience')">Experience</li>
+            <li onclick="showPage('achievements')">Achievements</li>
+            <li onclick="showPage('education')">Education</li>
+            <li onclick="showPage('contact')">Contact</li>
+        </ul>
+        <span class="menu" onclick="toggleMenu()">☰</span>
+    </nav>
+    <section id="home" class="page active home">
+        <div class="hero">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYv5lo9HZYVu6AwUKtJzQJGBnaq0mo2mqa_Q&s" alt="Tuli Saha">
+            <div class="hero-text">
+                <h1>Hi, I'm <span>Tuli Saha</span></h1>
+                <p class="tagline">Creative Frontend Developer & CSE Student</p>
+                <p class="intro">
+                    Welcome to my personal portfolio! Here you can see my projects, skills, and the services I offer. I love crafting modern web experiences with clean design and responsive layouts.
+                </p>
+            </div>
+        </div>
+        <div class="cards two-column">
+            <div class="card glow">
+                <h3> Passion</h3>
+                <p>I enjoy turning ideas into beautiful, interactive web interfaces that users love to use.</p>
+            </div>
+            <div class="card glow">
+                <h3>Strength</h3>
+                <p>Strong frontend development skills with a focus on responsive design and smooth user experience.</p>
+            </div>
+            <div class="card glow">
+                <h3> Goal</h3>
+                <p>To become a professional full-stack developer and work on innovative web applications.</p>
+            </div>
+            <div class="card glow">
+                <h3>Creativity</h3>
+                <p>Love experimenting with colors, animations, and layouts to make websites engaging.</p>
+            </div>
+        </div>
+        <div class="stats">
+            <div>
+                <h2>10+</h2>
+                <p>Projects</p>
+            </div>
+            <div>
+                <h2>5+</h2>
+                <p>Skills</p>
+            </div>
+            <div>
+                <h2>100%</h2>
+                <p>Dedication</p>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="page">
+        <h1>About Me</h1>
+        <p class="desc">Know more about who I am and what I do.</p>
+        <div class="cards two-column">
+            <div class="card">
+                <h3> Computer Science Student</h3>
+                <p>Currently pursuing BSc in Computer Science. Passionate about web technologies, algorithms, and creative design.</p>
+            </div>
+            <div class="card">
+                <h3>UI/UX Enthusiast</h3>
+                <p>I focus on creating intuitive and user-friendly interfaces that are visually appealing and easy to navigate.</p>
+            </div>
+            <div class="card">
+                <h3>Problem Solver</h3>
+                <p>Enjoy tackling challenges and coming up with efficient solutions using logic and coding skills.</p>
+            </div>
+            <div class="card">
+                <h3>Web Lover</h3>
+                <p>Web development allows me to mix creativity with logic and create digital experiences for everyone.</p>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="page">
+        <h1>My Skills</h1>
+        <p class="desc">Technologies and tools I work with</p>
+
+        <div class="skill-box">
+            <p>HTML</p>
+            <div class="bar"><span style="width:95%"></span></div>
+            <p>CSS</p>
+            <div class="bar"><span style="width:90%"></span></div>
+            <p>JavaScript</p>
+            <div class="bar"><span style="width:80%"></span></div>
+            <p>React</p>
+            <div class="bar"><span style="width:65%"></span></div>
+        </div>
+        <div class="cards two-column">
+            <div class="card">Responsive Design</div>
+            <div class="card">UI/UX Basics</div>
+            <div class="card">Git & GitHub</div>
+            <div class="card">Problem Solving</div>
+            <div class="card">Team Collaboration</div>
+            <div class="card">Debugging</div>
+        </div>
+    </section>
+    <section id="projects" class="page">
+        <h1>Projects</h1>
+        <p class="desc">Some of my recent work</p>
+
+        <div class="cards two-column">
+            <div class="card glow">
+                <h3>Portfolio Website</h3>
+                <p>My personal responsive portfolio using HTML, CSS & JS with creative design.</p>
+            </div>
+            <div class="card glow">
+                <h3>Online Shopping UI</h3>
+                <p>E-commerce front-end with product cards, filters, and modern layout.</p>
+            </div>
+            <div class="card glow">
+                <h3>Landing Page Design</h3>
+                <p>Modern landing page with animations and responsive behavior for all devices.</p>
+            </div>
+            <div class="card glow">
+                <h3>University Assignment</h3>
+                <p>Academic web project with clean design, proper structure, and functionality.</p>
+            </div>
+        </div>
+    </section>
+    <section id="services" class="page">
+        <h1>Services</h1>
+        <p class="desc">What I can do for you</p>
+        <div class="cards two-column">
+            <div class="card glow">Web Design</div>
+            <div class="card glow">Frontend Development</div>
+            <div class="card glow">Responsive Layout</div>
+            <div class="card glow">Bug Fixing</div>
+            <div class="card glow">UI Improvement</div>
+            <div class="card glow">Consulting</div>
+        </div>
+    </section>
+    <section id="experience" class="page">
+        <h1>Experience</h1>
+        <div class="cards two-column">
+            <div class="card glow">Academic Projects</div>
+            <div class="card glow">Personal Practice Work</div>
+            <div class="card glow">Group Project Experience</div>
+            <div class="card glow">Freelance Mock Projects</div>
+        </div>
+    </section>
+    <section id="achievements" class="page">
+        <h1>Achievements</h1>
+        <div class="cards two-column">
+            <div class="card glow">Completed Multiple Academic Projects</div>
+            <div class="card glow">Frontend Skill Improvement</div>
+            <div class="card glow">Creative UI Designs</div>
+            <div class="card glow">Consistent Learning & Growth</div>
+        </div>
+    </section>
+    <section id="education" class="page">
+        <h1>Education</h1>
+        <div class="cards two-column">
+            <div class="card glow">BSc in CSE (Running)</div>
+            <div class="card glow">Web Development Practice</div>
+            <div class="card glow">Self Learning & Online Courses</div>
+            <div class="card glow">University Coursework</div>
+        </div>
+    </section>
+    <section id="contact" class="page">
+        <h1>Contact Me</h1>
+        <div class="cards two-column">
+            <div class="card glow"> ancde308@gmail.com</div>
+            <div class="card glow">01820*******</div>
+            <div class="card glow"> Bangladesh</div>
+        </div>
+    </section>
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
